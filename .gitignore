@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Django
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+uploads/
+cks/
+csv_file/
+txt_file/
+train/
+val/
+
+# Model files
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+pytorch_model.bin
+work_need_dir/THUDM/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Vue
+dist/
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Large files
+*.exe
+*.zip
+*.tar.gz
+*.rar
+
+# Documentation (private)
+docs/*.doc
+docs/*.docx
+docs/*.pdf
