@@ -28,6 +28,7 @@ val/
 
 # Model files
 *.pth
+!backend/checkpoint1400.pth
 *.bin
 *.ckpt
 *.safetensors
