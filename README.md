@@ -4,6 +4,10 @@
 
 An intelligent dialogue system based on ChatGLM fine-tuning, supporting database file upload, automatic data processing, model training, and intelligent conversation.
 
+## 系统架构 | System Architecture
+
+![系统架构图](images/一张图看懂chatbot打造平台.png)
+
 ## 项目简介 | Project Overview
 
 本项目是一个完整的大语言模型微调和应用系统，主要功能包括：
@@ -21,6 +25,17 @@ This is a complete large language model fine-tuning and application system with 
 - ChatGLM model fine-tuning
 - Intelligent dialogue based on fine-tuned models
 - User authentication and permission management
+
+### 核心特性 | Key Features
+
+#### 低门槛与用户友好 | User-Friendly Interface
+![低门槛与用户友好](images/低门槛与用户友好.png)
+
+#### 数据安全 | Data Security
+![数据安全](images/数据安全.png)
+
+#### LoRA与模型量化 | LoRA & Model Quantization
+![LoRA与模型量化](images/lora与模型量化.png)
 
 ## 项目结构 | Project Structure
 
